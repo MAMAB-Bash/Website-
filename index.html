@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAMAB | استشارات وخدمات رقمية</title>
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:'#112440',gold:'#D4A93C',mist:'#ECECEC'},fontFamily:{sans:['Cairo','sans-serif']}}}}</script>
+<style>
+html{scroll-behavior:smooth}section,footer{scroll-margin-top:72px}
+.wrap{max-width:68rem;margin:auto;padding:4rem 1.25rem}
+h2{font-size:1.875rem;font-weight:800;text-align:center;margin-bottom:2rem}
+h2:after{content:'';display:block;width:3rem;height:3px;background:#D4A93C;margin:.5rem auto 0}
+.btn{display:inline-block;background:#D4A93C;color:#112440;font-weight:800;border-radius:.5rem;padding:.6rem 1.4rem}
+.card{background:#fff;color:#112440;border-radius:.75rem;padding:1.5rem;box-shadow:0 8px 24px #11244014;border-top:3px solid #D4A93C}
+.field{width:100%;border:1px solid #cbd0d8;border-radius:.5rem;padding:.75rem}
+</style>
+</head>
+<body class="font-sans bg-mist text-navy">
+<header class="sticky top-0 z-10 bg-navy text-white">
+ <div class="max-w-6xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+  <a href="#home" class="flex items-center gap-2 font-extrabold text-gold text-xl"><img src="logo.png" alt="MAMAB" class="w-12 h-12">MAMAB</a>
+  <a href="#contact" class="btn text-sm md:order-3">تواصل معنا</a>
+  <nav class="w-full md:w-auto flex gap-5 overflow-x-auto whitespace-nowrap text-sm py-1">
+   <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#work">أعمالنا</a><a href="#reviews">آراء العملاء</a><a href="#contact">اتصل بنا</a>
+  </nav>
+ </div>
+</header>
+
+<section id="home" class="bg-navy text-white">
+ <div class="wrap grid md:grid-cols-2 gap-10 items-center">
+  <div>
+   <h1 class="text-4xl md:text-5xl font-extrabold leading-snug text-gold">استشارات رقمية ترتقي بخطوتك القادمة</h1>
+   <p class="my-5 text-lg text-slate-200">MAMAB شركة تقدم استشارات وخدمات رقمية وإلكترونية.</p>
+   <a class="btn" href="https://wa.me/249990978591" target="_blank" rel="noopener">راسلنا على واتساب</a>
+   <a href="#services" class="inline-block border border-gold rounded-lg px-5 py-2 mt-2">استكشف خدماتنا</a>
+  </div>
+  <img src="logo.png" alt="" class="w-56 md:w-80 mx-auto rounded-full ring-2 ring-gold ring-offset-8 ring-offset-navy">
+ </div>
+</section>
+
+<section class="bg-navy text-center border-y-4 border-gold text-white">
+ <div class="max-w-5xl mx-auto px-4 py-6"><p class="text-gold font-semibold mb-3">شركاء النجاح</p>
+ <p class="text-slate-300">مكان شعارك هنا. <a href="#contact" class="underline text-gold">كن أول شركائنا</a></p></div>
+</section>
+
+<section id="about"><div class="wrap grid md:grid-cols-2 gap-8 items-center">
+ <div><h2 class="!text-right after:!mr-0">من نحن</h2>
+ <p class="leading-loose">نحن MAMAB، نقدم الاستشارات والخدمات الرقمية والإلكترونية للأفراد والمشاريع، ونساعدك على تقديم نفسك وعملك بصورة احترافية.</p></div>
+ <ul class="card space-y-3 font-semibold"><li>✓ نفهم هدفك قبل أن نبدأ</li><li>✓ تصميم يناسب احتياجك</li><li>✓ تواصل مباشر عبر واتساب</li></ul>
+</div></section>
+
+<section id="services" class="bg-white"><div class="wrap"><h2>خدماتنا</h2><div id="sv" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div></div></section>
+
+<section class="bg-navy text-white"><div class="wrap !py-10"><h2>بالأرقام</h2><div id="st" class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center"></div></div></section>
+
+<section id="work"><div class="wrap"><h2>أحدث الأعمال</h2>
+ <p class="text-center -mt-4 mb-5 text-sm">نماذج توضيحية لأنواع الأعمال التي ننفذها</p>
+ <div id="fl" class="flex flex-wrap justify-center gap-2 mb-6"></div>
+ <div id="wk" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+</div></section>
+
+<section id="reviews" class="bg-white"><div class="wrap text-center"><h2>آراء العملاء</h2>
+ <div class="card max-w-xl mx-auto"><p class="mb-4">تعاملت معنا؟ رأيك يهمنا وقد يُنشر هنا بعد موافقتك.</p>
+ <a class="btn" target="_blank" rel="noopener" href="https://wa.me/249990978591?text=%D8%B1%D8%A3%D9%8A%D9%8A%3A%20">أرسل رأيك</a></div>
+</div></section>
+
+<section id="contact"><div class="wrap max-w-2xl"><h2>تواصل معنا</h2>
+ <form id="f" class="card space-y-4">
+  <input id="n" required class="field" placeholder="الاسم" aria-label="الاسم">
+  <select id="s" class="field" aria-label="الخدمة"></select>
+  <textarea id="m" required rows="4" class="field" placeholder="رسالتك" aria-label="رسالتك"></textarea>
+  <button class="btn w-full">إرسال عبر واتساب</button>
+ </form>
+</div></section>
+
+<footer class="bg-navy text-white text-center px-4 py-10 space-y-3 border-t-4 border-gold">
+ <img src="logo.png" alt="MAMAB" class="w-20 mx-auto">
+ <p>استشارات وخدمات رقمية وإلكترونية</p>
+ <p><a dir="ltr" href="tel:+249990978591" class="text-gold">+249 990 978 591</a></p>
+ <p><a href="mailto:mbash.mamab@gmail.com" class="text-gold">mbash.mamab@gmail.com</a></p>
+ <p class="text-sm text-slate-400">© 2026 MAMAB. جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+// عدّل الخدمات هنا
+const services=[
+['📄','تصميم سير ذاتية احترافية','سيرة ذاتية مرتبة تبرز خبراتك ومهاراتك.'],
+['💡','استشارات رقمية','نساعدك على اختيار الأدوات والحلول المناسبة لعملك.'],
+['🌐','تصميم المواقع','مواقع متجاوبة تعمل على الهاتف والكمبيوتر.'],
+['🎨','تصميم الهوية والشعارات','شعار وألوان تعبر عن مشروعك.'],
+['📱','إدارة صفحات التواصل','تخطيط المحتوى وتصميم المنشورات.'],
+['📝','خدمات إلكترونية','تعبئة النماذج والتقديم الإلكتروني وتنسيق الملفات.']];
+// عدّل الأرقام هنا
+const stats=[['—','مشروع منجز'],['—','عميل'],['—','سنوات الخبرة'],['6','خدمات']];
+const works=[['سير ذاتية','سيرة ذاتية لمهندس','📄'],['سير ذاتية','سيرة ذاتية لخريج جديد','🎓'],['مواقع','موقع تعريفي لمشروع','🌐'],['تصميم','هوية بصرية لمتجر','🎨'],['تصميم','منشورات تواصل اجتماعي','📱'],['مواقع','صفحة هبوط لخدمة','💻']];
+$('sv').innerHTML=services.map(([i,t,d])=>`<div class="card"><div class="text-3xl bg-navy w-14 h-14 rounded-lg grid place-items-center mb-3">${i}</div><h3 class="font-extrabold text-lg">${t}</h3><p>${d}</p></div>`).join('');
+$('st').innerHTML=stats.map(([v,l])=>`<div class="border border-gold/40 rounded-xl py-5"><b class="text-4xl text-gold">${v}</b><p>${l}</p></div>`).join('');
+$('s').innerHTML=services.map(x=>`<option>${x[1]}</option>`).join('');
+function show(c){
+ $('wk').innerHTML=works.filter(w=>c==='الكل'||w[0]===c).map(([k,t,i])=>`<div class="card"><div class="bg-navy rounded-lg h-32 grid place-items-center text-5xl mb-3">${i}</div><small>${k}</small><h3 class="font-extrabold">${t}</h3></div>`).join('');
+ [...$('fl').children].forEach(b=>{const on=b.textContent===c;b.className='rounded-full px-5 py-1 border border-navy '+(on?'bg-navy text-gold':'');b.setAttribute('aria-pressed',on)});
+}
+['الكل','سير ذاتية','مواقع','تصميم'].forEach(c=>{const b=document.createElement('button');b.textContent=c;b.onclick=()=>show(c);$('fl').append(b)});
+show('الكل');
+$('f').onsubmit=e=>{e.preventDefault();window.open('https://wa.me/249990978591?text='+encodeURIComponent(`الاسم: ${$('n').value}\nالخدمة: ${$('s').value}\n${$('m').value}`),'_blank')};
+</script>
+</body>
+</html>
